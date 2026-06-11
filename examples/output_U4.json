@@ -1,0 +1,205 @@
+{
+  "summary": {
+    "total_users": 1,
+    "total_records": 5,
+    "trends_detected": 2,
+    "anomalies_detected": 0,
+    "insights_generated": 3,
+    "abstentions": 3
+  },
+  "insights": [
+    {
+      "user_id": "U4",
+      "insight_type": "trend",
+      "metric": "steps",
+      "metric_label": "Daily Steps",
+      "claim": "Daily Steps has been increasing over the past 30 days.",
+      "evidence": "First-half average: 7083.1 steps/day. Second-half average: 8622.1 steps/day. Change: 22% increase. Regression p-value: 0.027.",
+      "confidence": 0.9727,
+      "direction": "increasing",
+      "abstain_reason": null
+    },
+    {
+      "user_id": "U4",
+      "insight_type": "trend",
+      "metric": "deep_work_hours",
+      "metric_label": "Deep Work (hours)",
+      "claim": "Deep Work (hours) has been declining over the past 30 days.",
+      "evidence": "First-half average: 3.6 hrs/day. Second-half average: 3.1 hrs/day. Change: 15% decrease. Regression p-value: 0.058.",
+      "confidence": 0.9419,
+      "direction": "declining",
+      "abstain_reason": null
+    },
+    {
+      "user_id": "U4",
+      "insight_type": "routine",
+      "metric": "exercise_minutes",
+      "metric_label": "Exercise (minutes)",
+      "claim": "U4 shows high variability in Exercise (minutes) \u2014 no consistent routine.",
+      "evidence": "30-day mean: 40.0, std: 28.1, coefficient of variation: 0.703 (threshold \u2265 0.5).",
+      "confidence": 0.85,
+      "direction": null,
+      "abstain_reason": null
+    },
+    {
+      "user_id": "U4",
+      "insight_type": "abstain",
+      "metric": "sleep_hours",
+      "metric_label": "Sleep (hours)",
+      "claim": "No reliable Sleep (hours) trend detected for U4.",
+      "evidence": "Regression p-value was 0.5322, yielding confidence 0.47 \u2014 below the 0.7 threshold required to make a directional claim.",
+      "confidence": 0.0,
+      "direction": null,
+      "abstain_reason": "Confidence 0.47 < threshold 0.7"
+    },
+    {
+      "user_id": "U4",
+      "insight_type": "abstain",
+      "metric": "screen_time_hours",
+      "metric_label": "Screen Time (hours)",
+      "claim": "No reliable Screen Time (hours) trend detected for U4.",
+      "evidence": "Regression p-value was 0.9231, yielding confidence 0.08 \u2014 below the 0.7 threshold required to make a directional claim.",
+      "confidence": 0.0,
+      "direction": null,
+      "abstain_reason": "Confidence 0.08 < threshold 0.7"
+    },
+    {
+      "user_id": "U4",
+      "insight_type": "abstain",
+      "metric": "exercise_minutes",
+      "metric_label": "Exercise (minutes)",
+      "claim": "No reliable Exercise (minutes) trend detected for U4.",
+      "evidence": "Regression p-value was 0.9714, yielding confidence 0.03 \u2014 below the 0.7 threshold required to make a directional claim.",
+      "confidence": 0.0,
+      "direction": null,
+      "abstain_reason": "Confidence 0.03 < threshold 0.7"
+    }
+  ],
+  "anomalies": [],
+  "patterns": {
+    "trends": [
+      {
+        "user_id": "U4",
+        "metric": "steps",
+        "metric_label": "Daily Steps",
+        "n_points": 30,
+        "slope": 108.9266,
+        "p_value": 0.0273,
+        "direction": "increasing",
+        "first_half_mean": 7083.07,
+        "second_half_mean": 8622.07,
+        "delta_pct": 21.7,
+        "confidence": 0.9727,
+        "insufficient_data": false,
+        "abstain_reason": null
+      },
+      {
+        "user_id": "U4",
+        "metric": "sleep_hours",
+        "metric_label": "Sleep (hours)",
+        "n_points": 30,
+        "slope": 0.0133,
+        "p_value": 0.5322,
+        "direction": "increasing",
+        "first_half_mean": 6.93,
+        "second_half_mean": 7.11,
+        "delta_pct": 2.6,
+        "confidence": 0.4678,
+        "insufficient_data": false,
+        "abstain_reason": null
+      },
+      {
+        "user_id": "U4",
+        "metric": "screen_time_hours",
+        "metric_label": "Screen Time (hours)",
+        "n_points": 30,
+        "slope": -0.0046,
+        "p_value": 0.9231,
+        "direction": "declining",
+        "first_half_mean": 5.71,
+        "second_half_mean": 5.67,
+        "delta_pct": -0.7,
+        "confidence": 0.0769,
+        "insufficient_data": false,
+        "abstain_reason": null
+      },
+      {
+        "user_id": "U4",
+        "metric": "deep_work_hours",
+        "metric_label": "Deep Work (hours)",
+        "n_points": 30,
+        "slope": -0.0647,
+        "p_value": 0.0581,
+        "direction": "declining",
+        "first_half_mean": 3.65,
+        "second_half_mean": 3.1,
+        "delta_pct": -15.0,
+        "confidence": 0.9419,
+        "insufficient_data": false,
+        "abstain_reason": null
+      },
+      {
+        "user_id": "U4",
+        "metric": "exercise_minutes",
+        "metric_label": "Exercise (minutes)",
+        "n_points": 30,
+        "slope": 0.0218,
+        "p_value": 0.9714,
+        "direction": "increasing",
+        "first_half_mean": 42.73,
+        "second_half_mean": 37.27,
+        "delta_pct": -12.8,
+        "confidence": 0.0286,
+        "insufficient_data": false,
+        "abstain_reason": null
+      }
+    ],
+    "routines": [
+      {
+        "user_id": "U4",
+        "metric": "steps",
+        "metric_label": "Daily Steps",
+        "cv": 0.3032,
+        "is_consistent": false,
+        "mean": 7852.57,
+        "std": 2380.64
+      },
+      {
+        "user_id": "U4",
+        "metric": "sleep_hours",
+        "metric_label": "Sleep (hours)",
+        "cv": 0.1404,
+        "is_consistent": true,
+        "mean": 7.02,
+        "std": 0.99
+      },
+      {
+        "user_id": "U4",
+        "metric": "screen_time_hours",
+        "metric_label": "Screen Time (hours)",
+        "cv": 0.389,
+        "is_consistent": false,
+        "mean": 5.69,
+        "std": 2.21
+      },
+      {
+        "user_id": "U4",
+        "metric": "deep_work_hours",
+        "metric_label": "Deep Work (hours)",
+        "cv": 0.483,
+        "is_consistent": false,
+        "mean": 3.37,
+        "std": 1.63
+      },
+      {
+        "user_id": "U4",
+        "metric": "exercise_minutes",
+        "metric_label": "Exercise (minutes)",
+        "cv": 0.703,
+        "is_consistent": false,
+        "mean": 40.0,
+        "std": 28.12
+      }
+    ]
+  }
+}

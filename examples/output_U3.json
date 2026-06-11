@@ -1,0 +1,241 @@
+{
+  "summary": {
+    "total_users": 1,
+    "total_records": 5,
+    "trends_detected": 2,
+    "anomalies_detected": 2,
+    "insights_generated": 4,
+    "abstentions": 3
+  },
+  "insights": [
+    {
+      "user_id": "U3",
+      "insight_type": "trend",
+      "metric": "sleep_hours",
+      "metric_label": "Sleep (hours)",
+      "claim": "Sleep (hours) has been increasing over the past 30 days.",
+      "evidence": "First-half average: 6.7 hrs/night. Second-half average: 7.2 hrs/night. Change: 9% increase. Regression p-value: 0.023.",
+      "confidence": 0.9772,
+      "direction": "increasing",
+      "abstain_reason": null
+    },
+    {
+      "user_id": "U3",
+      "insight_type": "trend",
+      "metric": "deep_work_hours",
+      "metric_label": "Deep Work (hours)",
+      "claim": "Deep Work (hours) has been declining over the past 30 days.",
+      "evidence": "First-half average: 3.7 hrs/day. Second-half average: 2.4 hrs/day. Change: 35% decrease. Regression p-value: 0.025.",
+      "confidence": 0.9754,
+      "direction": "declining",
+      "abstain_reason": null
+    },
+    {
+      "user_id": "U3",
+      "insight_type": "routine",
+      "metric": "deep_work_hours",
+      "metric_label": "Deep Work (hours)",
+      "claim": "U3 shows high variability in Deep Work (hours) \u2014 no consistent routine.",
+      "evidence": "30-day mean: 3.0, std: 1.6, coefficient of variation: 0.536 (threshold \u2265 0.5).",
+      "confidence": 0.85,
+      "direction": null,
+      "abstain_reason": null
+    },
+    {
+      "user_id": "U3",
+      "insight_type": "routine",
+      "metric": "exercise_minutes",
+      "metric_label": "Exercise (minutes)",
+      "claim": "U3 shows high variability in Exercise (minutes) \u2014 no consistent routine.",
+      "evidence": "30-day mean: 43.8, std: 22.4, coefficient of variation: 0.512 (threshold \u2265 0.5).",
+      "confidence": 0.85,
+      "direction": null,
+      "abstain_reason": null
+    },
+    {
+      "user_id": "U3",
+      "insight_type": "abstain",
+      "metric": "steps",
+      "metric_label": "Daily Steps",
+      "claim": "No reliable Daily Steps trend detected for U3.",
+      "evidence": "Regression p-value was 0.4588, yielding confidence 0.54 \u2014 below the 0.7 threshold required to make a directional claim.",
+      "confidence": 0.0,
+      "direction": null,
+      "abstain_reason": "Confidence 0.54 < threshold 0.7"
+    },
+    {
+      "user_id": "U3",
+      "insight_type": "abstain",
+      "metric": "screen_time_hours",
+      "metric_label": "Screen Time (hours)",
+      "claim": "No reliable Screen Time (hours) trend detected for U3.",
+      "evidence": "Regression p-value was 0.6274, yielding confidence 0.37 \u2014 below the 0.7 threshold required to make a directional claim.",
+      "confidence": 0.0,
+      "direction": null,
+      "abstain_reason": "Confidence 0.37 < threshold 0.7"
+    },
+    {
+      "user_id": "U3",
+      "insight_type": "abstain",
+      "metric": "exercise_minutes",
+      "metric_label": "Exercise (minutes)",
+      "claim": "No reliable Exercise (minutes) trend detected for U3.",
+      "evidence": "Regression p-value was 0.7684, yielding confidence 0.23 \u2014 below the 0.7 threshold required to make a directional claim.",
+      "confidence": 0.0,
+      "direction": null,
+      "abstain_reason": "Confidence 0.23 < threshold 0.7"
+    }
+  ],
+  "anomalies": [
+    {
+      "user_id": "U3",
+      "date": "2026-01-23",
+      "metric": "exercise_minutes",
+      "metric_label": "Exercise (minutes)",
+      "value": 86.0,
+      "z_score": 1.879,
+      "direction": "unusually_high",
+      "user_mean": 43.83,
+      "user_std": 22.44,
+      "reason": "Exercise (minutes) was 86.0 on 2026-01-23, which is 1.9\u03c3 above this user's 30-day average of 43.8 (\u00b122.4)"
+    },
+    {
+      "user_id": "U3",
+      "date": "2026-01-28",
+      "metric": "steps",
+      "metric_label": "Daily Steps",
+      "value": 11900.0,
+      "z_score": 1.771,
+      "direction": "unusually_high",
+      "user_mean": 7803.4,
+      "user_std": 2313.35,
+      "reason": "Daily Steps was 11900.0 on 2026-01-28, which is 1.8\u03c3 above this user's 30-day average of 7803.4 (\u00b12313.4)"
+    }
+  ],
+  "patterns": {
+    "trends": [
+      {
+        "user_id": "U3",
+        "metric": "steps",
+        "metric_label": "Daily Steps",
+        "n_points": 30,
+        "slope": -36.9353,
+        "p_value": 0.4588,
+        "direction": "declining",
+        "first_half_mean": 8097.53,
+        "second_half_mean": 7509.27,
+        "delta_pct": -7.3,
+        "confidence": 0.5412,
+        "insufficient_data": false,
+        "abstain_reason": null
+      },
+      {
+        "user_id": "U3",
+        "metric": "sleep_hours",
+        "metric_label": "Sleep (hours)",
+        "n_points": 30,
+        "slope": 0.0425,
+        "p_value": 0.0228,
+        "direction": "increasing",
+        "first_half_mean": 6.65,
+        "second_half_mean": 7.23,
+        "delta_pct": 8.8,
+        "confidence": 0.9772,
+        "insufficient_data": false,
+        "abstain_reason": null
+      },
+      {
+        "user_id": "U3",
+        "metric": "screen_time_hours",
+        "metric_label": "Screen Time (hours)",
+        "n_points": 30,
+        "slope": -0.0232,
+        "p_value": 0.6274,
+        "direction": "declining",
+        "first_half_mean": 5.49,
+        "second_half_mean": 5.52,
+        "delta_pct": 0.6,
+        "confidence": 0.3726,
+        "insufficient_data": false,
+        "abstain_reason": null
+      },
+      {
+        "user_id": "U3",
+        "metric": "deep_work_hours",
+        "metric_label": "Deep Work (hours)",
+        "n_points": 30,
+        "slope": -0.0757,
+        "p_value": 0.0246,
+        "direction": "declining",
+        "first_half_mean": 3.68,
+        "second_half_mean": 2.39,
+        "delta_pct": -35.0,
+        "confidence": 0.9754,
+        "insufficient_data": false,
+        "abstain_reason": null
+      },
+      {
+        "user_id": "U3",
+        "metric": "exercise_minutes",
+        "metric_label": "Exercise (minutes)",
+        "n_points": 30,
+        "slope": 0.143,
+        "p_value": 0.7684,
+        "direction": "increasing",
+        "first_half_mean": 39.07,
+        "second_half_mean": 48.6,
+        "delta_pct": 24.4,
+        "confidence": 0.2316,
+        "insufficient_data": false,
+        "abstain_reason": null
+      }
+    ],
+    "routines": [
+      {
+        "user_id": "U3",
+        "metric": "steps",
+        "metric_label": "Daily Steps",
+        "cv": 0.2965,
+        "is_consistent": false,
+        "mean": 7803.4,
+        "std": 2313.35
+      },
+      {
+        "user_id": "U3",
+        "metric": "sleep_hours",
+        "metric_label": "Sleep (hours)",
+        "cv": 0.1302,
+        "is_consistent": true,
+        "mean": 6.94,
+        "std": 0.9
+      },
+      {
+        "user_id": "U3",
+        "metric": "screen_time_hours",
+        "metric_label": "Screen Time (hours)",
+        "cv": 0.4012,
+        "is_consistent": false,
+        "mean": 5.5,
+        "std": 2.21
+      },
+      {
+        "user_id": "U3",
+        "metric": "deep_work_hours",
+        "metric_label": "Deep Work (hours)",
+        "cv": 0.536,
+        "is_consistent": false,
+        "mean": 3.04,
+        "std": 1.63
+      },
+      {
+        "user_id": "U3",
+        "metric": "exercise_minutes",
+        "metric_label": "Exercise (minutes)",
+        "cv": 0.512,
+        "is_consistent": false,
+        "mean": 43.83,
+        "std": 22.44
+      }
+    ]
+  }
+}
